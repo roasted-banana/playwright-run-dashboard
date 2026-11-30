@@ -261,7 +261,8 @@ for its full eight hours.
 **Context.** The Worker's logic is inseparable from its bindings. Mocking
 `env.DB.prepare()` to return canned rows tests the mock.
 
-**Decision.** `@cloudflare/vitest-pool-workers` runs the suite inside workerd,
+**Decision.** `@cloudflare/vitest-plugin` (published as `@cloudflare/vitest-pool-workers` until
+Cloudflare renamed it in 2026) runs the suite inside workerd,
 with a real local D1 and a real local R2. Every test drives the exported `fetch`
 handler rather than importing a route function, so the middleware chain —
 session lookup, then the role gate — is actually exercised.
