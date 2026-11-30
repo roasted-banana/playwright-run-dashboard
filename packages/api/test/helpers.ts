@@ -4,7 +4,7 @@ import {
   createExecutionContext,
   waitOnExecutionContext,
 } from 'cloudflare:test'
-import type { D1Migration } from '@cloudflare/vitest-pool-workers'
+import type { D1Migration } from '@cloudflare/vitest-plugin'
 import worker from '../src/index'
 import { hmacHex } from '../src/crypto'
 import { createAdminToken, createToken } from '../src/auth'

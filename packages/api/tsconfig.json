@@ -3,7 +3,7 @@
   "compilerOptions": {
     // `cloudflare:test` is a virtual module the pool provides at runtime; its
     // types come from the package rather than from a file on disk.
-    "types": ["@cloudflare/workers-types", "@cloudflare/vitest-pool-workers/types"],
+    "types": ["@cloudflare/workers-types", "@cloudflare/vitest-plugin/types"],
     "lib": ["ES2022"]
   },
   // vitest.config.ts is deliberately excluded: it runs in Node, not workerd,
